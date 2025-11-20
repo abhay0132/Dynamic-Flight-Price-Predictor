@@ -1,0 +1,7 @@
+venv/
+node_modules/
+__pycache__/
+model.joblib
+*.log
+.env
+.DS_Store
